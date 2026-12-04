@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc185577f419484c882f65a4cbfd209, type: 3}
+  m_Name: EndingsDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::EndingsDatabase
+  Endings:
+  - {fileID: 11400000, guid: 55658e409becca94594e66b42747ac6e, type: 2}
+  - {fileID: 11400000, guid: 46c7815dde8443f4286f9bf30b01c734, type: 2}
+  - {fileID: 11400000, guid: d46ad31e761cc2845b2b44a25f386020, type: 2}
+  - {fileID: 11400000, guid: b9379d51a3e7efa48b5c0f81ad717577, type: 2}
+  - {fileID: 11400000, guid: 3a1b0a1a3dba8fa43bd199b9e9dd089a, type: 2}
+  - {fileID: 11400000, guid: 52228b48520c8f449bb6004c75fefcde, type: 2}
+  - {fileID: 11400000, guid: 43529241e93e79441ad88636a610757d, type: 2}
